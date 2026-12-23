@@ -1,0 +1,11 @@
+# studio installs and build output (also see cartoon-why-explainer/template/.gitignore)
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+out/
+output/
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,419 @@
+{
+ "pop": {
+  "title": "cartoon poppyup appearances -0003.aiff",
+  "creator": "martian",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/martian/sounds/19286",
+  "source": "freesound",
+  "query": "pop cartoon",
+  "kind": "oneshot",
+  "seconds": 0.5,
+  "check": "event stands 108 dB above the quiet parts, at 0.40 s"
+ },
+ "drip": {
+  "title": "Water_drop_9.wav",
+  "creator": "deleted_user_2104797",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/deleted_user_2104797/sounds/166325",
+  "source": "freesound",
+  "query": "water drip single",
+  "kind": "oneshot",
+  "seconds": 0.47,
+  "check": "event stands 78 dB above the quiet parts, at 0.22 s"
+ },
+ "thunder": {
+  "title": "Thunder Clap",
+  "creator": "DaniloSFX",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/DaniloSFX/sounds/672776",
+  "source": "freesound",
+  "query": "thunder clap",
+  "kind": "oneshot",
+  "seconds": 4.0,
+  "check": "event stands 47 dB above the quiet parts, at 0.15 s"
+ },
+ "splash": {
+  "title": "Water splash, emptying a bucket 1",
+  "creator": "wormer2",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/wormer2/sounds/415668",
+  "source": "freesound",
+  "query": "water splash bucket",
+  "kind": "oneshot",
+  "seconds": 2.0,
+  "check": "event stands 57 dB above the quiet parts, at 0.55 s"
+ },
+ "rain_light": {
+  "title": "Light rain falling at night in Hawaii",
+  "creator": "Sassaby",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/Sassaby/sounds/400178",
+  "source": "freesound",
+  "query": "light rain",
+  "kind": "loop",
+  "seconds": 30.0,
+  "check": "loudness spread 1.2 dB"
+ },
+ "rain_heavy": {
+  "title": "Heavy rain_clear recording",
+  "creator": "dersinnsspace",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/dersinnsspace/sounds/435221",
+  "source": "freesound",
+  "query": "heavy rain downpour",
+  "kind": "loop",
+  "seconds": 30.0,
+  "check": "loudness spread 0.7 dB"
+ },
+ "fire": {
+  "title": "fire crackles",
+  "creator": "florianreichelt",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/florianreichelt/sounds/563766",
+  "source": "freesound",
+  "query": "fire crackling",
+  "kind": "loop",
+  "seconds": 30.0,
+  "check": "loudness spread 1.7 dB"
+ },
+ "crowd_panic": {
+  "title": "Crowd Screaming",
+  "creator": "DigestContent",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/DigestContent/sounds/459101",
+  "source": "freesound",
+  "query": "crowd panic screaming",
+  "kind": "loop",
+  "seconds": 11.73,
+  "check": "loudness spread 1.1 dB"
+ },
+ "crowd_cheer": {
+  "title": "Short Crowd Cheer 2.flac",
+  "creator": "qubodup",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/qubodup/sounds/182572",
+  "source": "freesound",
+  "query": "crowd cheering",
+  "kind": "loop",
+  "seconds": 5.13,
+  "check": "loudness spread 1.9 dB"
+ },
+ "hiss": {
+  "title": "Steam.wav",
+  "creator": "SukritSen",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/SukritSen/sounds/398077",
+  "source": "freesound",
+  "query": "steam hiss",
+  "kind": "oneshot",
+  "seconds": 3.0,
+  "check": "event stands 48 dB above the quiet parts, at 0.53 s"
+ },
+ "fireworks": {
+  "title": "Firework Explosion 3",
+  "creator": "deleted_user_3544904",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/deleted_user_3544904/sounds/212683",
+  "source": "freesound",
+  "query": "fireworks explosion",
+  "kind": "oneshot",
+  "seconds": 2.5,
+  "check": "event stands 62 dB above the quiet parts, at 0.00 s"
+ },
+ "wind": {
+  "title": "Howling Wind",
+  "creator": "Kodack",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/Kodack/sounds/256862",
+  "source": "freesound",
+  "query": "winter wind howling",
+  "kind": "loop",
+  "seconds": 16.98,
+  "check": "loudness spread 1.6 dB"
+ },
+ "dog_bark": {
+  "title": "Dog Barking Single 2.wav",
+  "creator": "SpaceJoe",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/SpaceJoe/sounds/483180",
+  "source": "freesound",
+  "query": "dog bark single",
+  "kind": "oneshot",
+  "seconds": 0.55,
+  "check": "event stands 71 dB above the quiet parts, at 0.32 s"
+ },
+ "engine_idle": {
+  "title": "Fire Truck - Idle",
+  "creator": "Filmscore",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/Filmscore/sounds/268526",
+  "source": "freesound",
+  "query": "truck engine idle",
+  "kind": "loop",
+  "seconds": 13.48,
+  "check": "loudness spread 0.2 dB"
+ },
+ "snow_steps": {
+  "title": "footsteps snow walking to walking away.wav",
+  "creator": "lwdickens",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/lwdickens/sounds/261227",
+  "source": "freesound",
+  "query": "footsteps snow",
+  "kind": "loop",
+  "seconds": 30.0,
+  "check": "loudness spread 2.9 dB"
+ },
+ "chime": {
+  "title": "Wind Chime (G-003) +.wav",
+  "creator": "GnoteSoundz",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/GnoteSoundz/sounds/169855",
+  "source": "freesound",
+  "query": "wind chime",
+  "kind": "oneshot",
+  "seconds": 2.5,
+  "check": "event stands 48 dB above the quiet parts, at 0.35 s"
+ },
+ "kids_laugh": {
+  "title": "AMB COLEGIO Y PAJAROS.wav",
+  "creator": "nickmed401",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/nickmed401/sounds/426479",
+  "source": "freesound",
+  "query": "children laughing playground",
+  "kind": "loop",
+  "seconds": 30.0,
+  "check": "loudness spread 1.5 dB"
+ },
+ "knock": {
+  "title": "wood door knock.wav",
+  "creator": "ripper351",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/ripper351/sounds/151088",
+  "source": "freesound",
+  "query": "knock on wooden door",
+  "kind": "oneshot",
+  "seconds": 1.2,
+  "check": "event stands 98 dB above the quiet parts, at 0.24 s"
+ },
+ "birds_summer": {
+  "title": "140614_LpzPark_Center_R.wav",
+  "creator": "blaukreuz",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/blaukreuz/sounds/240927",
+  "source": "freesound",
+  "query": "birds singing summer morning",
+  "kind": "loop",
+  "seconds": 30.0,
+  "check": "loudness spread 1.5 dB"
+ },
+ "crickets": {
+  "title": "crickets night urban park or residential backyard suburbs distant city skyline and owl India.flac",
+  "creator": "kyles",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/kyles/sounds/451946",
+  "source": "freesound",
+  "query": "crickets night",
+  "kind": "loop",
+  "seconds": 30.0,
+  "check": "loudness spread 0.7 dB"
+ },
+ "carnival": {
+  "title": "Market fair ambience with crowd hubbub far and cars passing",
+  "creator": "felix.blume",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/felix.blume/sounds/705302",
+  "source": "freesound",
+  "query": "fair crowd ambience",
+  "kind": "loop",
+  "seconds": 30.0,
+  "check": "loudness spread 1.9 dB"
+ },
+ "shovel_scrape": {
+  "title": "synthesized shovel scrape (filtered noise)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "offkey_sing": {
+  "title": "synthesized off-key kazoo 'la-la' (buzzy tone with vibrato)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "radio_static": {
+  "title": "synthesized radio static crackle (filtered noise)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "plow_beep": {
+  "title": "synthesized truck back-up beep (1.1 kHz tone)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "ring_clink": {
+  "title": "synthesized glass clink (three decaying partials)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "horn_honk": {
+  "title": "synthesized delivery truck horn (two buzzy tones)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "duck_squeak": {
+  "title": "synthesized rubber duck squeak (wobbling whistle)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "boing": {
+  "title": "synthesized cartoon spring boing",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "paper_rip": {
+  "title": "synthesized wrapping paper tear (crackly filtered noise)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "piano_bong": {
+  "title": "synthesized low piano note (decaying harmonics)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "tape_rewind": {
+  "title": "synthesized tape rewind chirp",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "slowmo": {
+  "title": "synthesized slow-motion falling tone",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "thud": {
+  "title": "synthesized soft thud (low knock and noise)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "snore": {
+  "title": "synthesized snore (rumbling noise and a whistle)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "tape_tear": {
+  "title": "synthesized sticky tape screech",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "hic": {
+  "title": "synthesized cartoon hiccup blip",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "click": {
+  "title": "synthesized click (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "pop_b": {
+  "title": "synthesized pop b (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "pop_c": {
+  "title": "synthesized pop c (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "pop_soft": {
+  "title": "synthesized pop soft (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "pop_soft_in": {
+  "title": "synthesized pop soft in (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "bell_pop": {
+  "title": "synthesized bell pop (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "whoosh_short": {
+  "title": "synthesized whoosh short (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "whoosh_quick": {
+  "title": "synthesized whoosh quick (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "whoosh_air": {
+  "title": "synthesized whoosh air (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "transition": {
+  "title": "synthesized transition (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "riser": {
+  "title": "synthesized riser (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "riser_burst": {
+  "title": "synthesized riser burst (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "riser_fear": {
+  "title": "synthesized riser fear (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "clock_tick": {
+  "title": "synthesized clock tick (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ },
+ "money": {
+  "title": "synthesized money (scripts/make_starter_sfx.py)",
+  "creator": "generated",
+  "licence": "none needed (synthesized, no recording)",
+  "page": ""
+ }
+}

@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+out/
+public/audio/
+projects/*/final.json
+projects/*/storyboard.json
+projects/*/sounds.json
+projects/*/story.json
+projects/*/beats.md
+projects/*/audio/
+projects/*/*.log
+projects/*/words_check.json
