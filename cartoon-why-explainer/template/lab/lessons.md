@@ -26,7 +26,7 @@ From the demo episode (stopsigns: 2D cutouts in diorama sets, 1080x1920, ElevenL
 
 - **Some Python installs have no tzdata, so `zoneinfo` fails for America/New_York.** Compute upload times with `node -e` and `Intl.DateTimeFormat`, which ships the ICU time-zone data.
 
-- **Government sites can time out for scripted fetches.** `https://web.archive.org/web/2024id_/<url>` with curl worked. Extract the text with `python -I scripts/html2txt.py`.
+- **Government sites can time out for scripted fetches.** `https://web.archive.org/web/2024id_/<url>` with curl worked. Extract the text with the skill's `python -I scripts/html2txt.py page.html page.txt`.
 
 - **Look for cameras inside things before rendering.**
   - A camera inside a prop, a wall or a crowd member gives a black or single-colour frame.

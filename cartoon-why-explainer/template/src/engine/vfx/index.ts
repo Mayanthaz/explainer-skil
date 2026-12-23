@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Effects library. Every effect is stateless: what it shows at frame f is computed from f and a seed only, so frames
 // can be rendered in any order and sub-frame samples (motion blur) just work. Sizes are studs, times are frames at 30 fps.
 // Looks and timings follow the measurements in reconstruction report D, section 5, and were tuned by eye against

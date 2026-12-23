@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Preview sheets for authoring a video: they work with any cast (pass { cast } as props, or the default cast is used).
 //   sheet.cast  — every character in a row, turning 12 degrees per frame
 //   sheet.faces — every expression on the first character

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Named registries: data files refer to sets, clips, moves, looks and programs by id; unknown ids fail loudly.
 export class Registry<T> {
   private items = new Map<string, T>();

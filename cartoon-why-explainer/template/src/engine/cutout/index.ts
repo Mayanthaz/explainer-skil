@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Registers the cartoon explainer pieces with the engine (2026-12-23):
 //   vfx "cutout"  a 2D paper-cutout character (character.ts)
 //   vfx "card"    a flat painted object: signs, cars, icons, text plates (cards.ts)

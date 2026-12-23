@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Seeded RNG and hash. The engine never uses Math.random or clocks: every value is a pure function of (seed, frame).
 export const rng = (seed: number) => {
   let s = seed | 0;

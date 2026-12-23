@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Mayanthaz
 """The studio's production steps, run in order for one project (projects/<name>/).
 Run from the studio folder with the studio Python:  .venv/Scripts/python scripts/eleven_pipeline.py <step> <name> [...]   (macOS/Linux: .venv/bin/python)
 

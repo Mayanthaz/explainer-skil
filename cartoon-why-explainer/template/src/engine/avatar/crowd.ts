@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Instanced crowds: hundreds of simplified avatars (two legs, torso, two arms, head with a drawn face, hair cap) in a
 // few draw calls. Members stand, cheer, walk or run; walkers really travel across the ground and wrap around inside
 // the crowd's rectangle. Every member has a face (grouped by skin and expression) and blinks.

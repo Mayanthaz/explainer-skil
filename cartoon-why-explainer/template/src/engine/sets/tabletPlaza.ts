@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // SET H — tablet plaza on the fire bank: gravel ground with straw, dark border wall, the water town beyond the canal,
 // the rule sign and a brazier on the wall. Ported from the calibration test (reconstruction/poc, target f00490).
 // Parameters are data (params/*.json) so the comparison loop can tune them without code changes.

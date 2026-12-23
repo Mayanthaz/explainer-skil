@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Mayanthaz
 """Same as align.py, plus: heard pieces of one script word ("mid" + "countdown", "11" + "59") are joined back into it before matching.
 Word timestamps for a narration, aligned to the written script. Runs locally (faster-whisper).
 usage: python align.py <narration.wav> <script.txt> <words.json>

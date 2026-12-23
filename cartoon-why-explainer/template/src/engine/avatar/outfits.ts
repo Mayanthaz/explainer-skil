@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Clothing is flat print on the boxes: canvas textures for the torso front, torso sides/back, sleeves and legs.
 import * as THREE from "three";
 import { drawFace, EXPRESSIONS, faceKey, type FaceOpts } from "./faces";

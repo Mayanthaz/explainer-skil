@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Data contract for characters (cast.json). Shared by the browser engine and the Node validator.
 import { z } from "zod";
 

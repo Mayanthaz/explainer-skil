@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Cartoon explainer Shorts rendered entirely in code: 2D cutout characters in 3D diorama sets (Three.js + Remotion).",
+  "license": "MIT",
   "scripts": {
     "typecheck": "tsc --noEmit"
   },

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Set library: a set builds static scenery into a scene from a params object (defaults merged with per-shot overrides).
 import type * as THREE from "three";
 import plazaDefaults from "../../../params/plaza_defaults.json";

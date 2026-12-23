@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Mayanthaz
 """Why Stop Signs Have 8 Sides: the demo episode of the cartoon explainer studio.
 41 shots, 2D cutout characters in diorama sets. Times: an int = a word index in words.json, "f12" = local frame 12."""
 import os

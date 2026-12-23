@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Hosts the engine inside a Remotion composition.
 //   - a hidden GL canvas (supersampled) that the engine draws into;
 //   - a visible 2D canvas at output size that receives the result.

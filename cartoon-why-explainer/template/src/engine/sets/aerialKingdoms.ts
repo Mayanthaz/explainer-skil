@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // SET A — aerial map of the two kingdoms: a canal between the water town (x < 0, blue roofs) and the fire town
 // (x > 0, red roofs), plains, landmarks, an island and smoke columns. Ported from the calibration test
 // (reconstruction/poc, target f00050). The canal runs along -Z around x = 0; ground is y = 0; units are studs.

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Mayanthaz
 """Checks a voice-over before it is accepted. Run after align.py.
 usage: python voice_check.py <narration.wav> <words.json>
 Reports pace, pauses, level, clipping and noise, each against the target measured on the reference

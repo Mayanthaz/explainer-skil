@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Mayanthaz
 """Lays the storyboard frames out as one labelled sheet.
 usage: python board_sheet.py projects/<name> <folder of rendered frames> <out.jpg>
 Each tile shows the frame with its shot number, start time, length, look and the words it covers."""

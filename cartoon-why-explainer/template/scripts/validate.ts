@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // npx tsx scripts/validate.ts data/cast.json  -> exits 1 and prints JSON paths on any schema error
 import fs from "node:fs";
 import { castFile } from "../src/schema/cast";

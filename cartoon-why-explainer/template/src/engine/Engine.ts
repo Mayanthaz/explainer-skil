@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // The engine: owns one WebGLRenderer on a plain canvas and draws a frame as a pure function of the frame number.
 // No React, no Remotion imports here.
 //   Stage   = one scene + camera + optional post settings (one per shot).

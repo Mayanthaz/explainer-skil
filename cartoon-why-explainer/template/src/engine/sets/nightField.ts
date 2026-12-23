@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // SET S — night battlefield: bare straw-littered soil, a row of dark houses with a few lit windows on the horizon,
 // an optional canal strip. Dimensions and colours are parameters so the comparison loop can tune them.
 import * as THREE from "three";

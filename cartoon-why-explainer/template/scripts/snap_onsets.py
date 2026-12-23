@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Mayanthaz
 """Moves each word's start to where the speech really begins, when the aligner put it inside the pause before the word.
 (faster-whisper sometimes starts a word at the end of the previous one, so its caption shows during the silence.)
 usage: python snap_onsets.py <narration.wav> <words.json> [--dry]

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // The finished video: 3D reel + captions + audio. Layer order as measured: render (with shake and motion blur) →
 // captions on top → encode. The audio is one pre-mixed file (voice + music bed), which stops dead where the mix ends.
 import React from "react";

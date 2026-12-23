@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // The "diorama" set for the cartoon explainer format: a clean toy-model world (ground, roads with lane lines,
 // buildings with windows, low-poly trees and hills, or an interior room) built from parameters. Flat 2D cutouts
 // stand inside it. Low-poly, flat-shaded geometry on purpose: it reads as a hand-made model, not as the blocky town.

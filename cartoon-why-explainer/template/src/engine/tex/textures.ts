@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 import * as THREE from "three";
 import { makeRng, range, type Rng } from "./pocRng";
 

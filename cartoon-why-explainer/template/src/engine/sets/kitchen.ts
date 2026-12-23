@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // SET P — home kitchen interior: small-brick sandstone walls with a band of blue-grey tiles and a low stone band,
 // a concrete floor and ceiling, a window in the left wall, a plank table and white plastic chairs.
 // The room is open toward +Z and +X (where the camera stands). Furniture positions are parameters.

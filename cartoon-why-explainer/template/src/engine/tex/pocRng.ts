@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 /** Deterministic PRNG (mulberry32). Never use Math.random() in scene code: renders must be reproducible. */
 export type Rng = () => number;
 

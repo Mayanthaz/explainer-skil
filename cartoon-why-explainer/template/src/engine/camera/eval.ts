@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Camera evaluation: keyframed position + target with per-segment easing, spherical interpolation around the target
 // (so arcs keep their radius and a linear ease on distance gives the constant %-per-frame creep measured on the
 // reference), plus additive shake. Pure function of the (possibly fractional) local frame.

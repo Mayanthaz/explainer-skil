@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Turns a story file + word timestamps into the render input for the Final composition.
 //   npx tsx scripts/build-video.ts projects/<name>
 // Reads   projects/<name>/story.json  (shots with word cues instead of frame counts)

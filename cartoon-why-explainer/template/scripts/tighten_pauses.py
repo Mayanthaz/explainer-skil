@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Mayanthaz
 """Shortens the pauses in a voice-over without touching speech.
 usage: python tighten_pauses.py <in.wav> <words.json> <out.wav> [--target 0.36]
 For every gap between words it finds the truly silent stretch (by level), and removes part of it from the middle so

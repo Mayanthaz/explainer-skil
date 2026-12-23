@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Canvas painting for the 2D cutout look (cartoon explainer format, 2026-12-23).
 // Everything here draws flat, outlined shapes onto 2D canvases that become textures on planes in the 3D scene.
 // Pure functions of their parameters: the same params always paint the same pixels.

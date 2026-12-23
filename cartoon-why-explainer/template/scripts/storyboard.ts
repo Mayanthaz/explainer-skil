@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Storyboard + beat table for a project, before the full render.
 //   npx tsx scripts/storyboard.ts projects/<name>
 // Reads   projects/<name>/final.json (from build-video.ts) and words.json

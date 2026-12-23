@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Flat painted "cards" for the cartoon explainer format: signs, cars, icons, text plates and small props, all drawn in
 // code (no image files) in the same outlined paper-cutout style as the characters. A card is a plane in the 3D set.
 import * as THREE from "three";

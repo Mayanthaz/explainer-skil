@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Mayanthaz
 """Writes a starter set of synthesized one-shot sounds into sfx/ (no recordings, so no licence is needed).
 
 usage: python scripts/make_starter_sfx.py [--force]

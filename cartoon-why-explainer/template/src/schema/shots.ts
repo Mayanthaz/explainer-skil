@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Data contract for a video's shots (shots.json). An agent authors this file; it never edits engine code.
 // Frames inside a shot are local (0 = the shot's first frame). Camera keys may start before 0 so that a whip-in is
 // already moving on the first frame.

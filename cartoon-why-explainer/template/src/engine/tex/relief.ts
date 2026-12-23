@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Surface relief. The reference's stone, brick and rock read as deep, lit geometry; flat colour textures do not.
 // Everything here starts from a height field (0 = deepest joint, 1 = proudest stone face) and derives from it:
 //   - a tangent-space normal map (so the sun and sky pick out every stone edge),

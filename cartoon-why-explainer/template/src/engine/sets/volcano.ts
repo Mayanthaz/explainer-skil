@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // A volcano above a plain: a huge ridged cone with glowing cracks, a row of small houses at its foot for scale, and,
 // optionally, an eruption (crater glow, a fire column, flying embers, a dark smoke plume).
 // The camera stands near the origin looking toward -Z; the cone's base centre is at [0, 0, -distance].

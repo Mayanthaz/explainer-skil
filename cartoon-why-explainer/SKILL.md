@@ -1,5 +1,6 @@
 ---
 name: cartoon-why-explainer
+license: MIT (see LICENSE). Sound effects and the font keep their own licences; see NOTICE.md.
 description: End-to-end production of cartoon "Why..." / "How..." fact-explainer YouTube Shorts (60-70 s, 1080x1920, 30 fps). The look is original 2D paper-cutout characters standing in 3D toy-model diorama sets, rendered entirely in code with Three.js and Remotion by the studio in template/. The workflow covers topic choice, fact check with sources, script, one-take narration (ElevenLabs or the user's own recording), shot list, storyboard check, render, automatic verification (ffprobe, caption sync, loudness), metadata with sources and a thumbnail prompt. Use it whenever the user asks for an explainer Short, a "Why X" video, a fact Short, "the next explainer" or a video in this cutout style, even if they don't name the skill.
 ---
 
@@ -71,7 +72,7 @@ Follow [references/fact-check.md](references/fact-check.md).
 - **Sources:** every claim needs a primary source where possible: a government agency, a standards body, the original document or a museum. A strong secondary source is the fallback.
 - **Claim list:** keep a list of claim, quote and URL. It goes into the description.
 - **Disputed facts:** if a fact is disputed (for example, which year came first), say it the safe way or leave it out.
-- **Slow sites:** if a government site times out, try `https://web.archive.org/web/2024id_/<url>`. Extract text with `python -I scripts/html2txt.py page.html`.
+- **Slow sites:** if a government site times out, try `https://web.archive.org/web/2024id_/<url>`. Extract text with `python -I scripts/html2txt.py page.html page.txt`.
 
 ### 3. Script
 Follow [references/script-rules.md](references/script-rules.md).

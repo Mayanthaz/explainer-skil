@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Mayanthaz
 """Shared helpers for cartoon "Why..." explainer Shorts (2D cutout characters in diorama sets), made 2026-12-23.
 Use from a project's make_story.py:  exec(open(os.path.join(HERE, "..", "_explainer_helpers.py"), encoding="utf-8").read())
 Engine pieces: vfx "cutout", vfx "card", set "diorama" (src/engine/cutout/). Pipeline: scripts/eleven_pipeline.py.

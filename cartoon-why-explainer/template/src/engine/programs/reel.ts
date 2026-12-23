@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // The reel program: renders a list of shots (shots.json) back to back. Each shot gets its own stage (scene, camera,
 // post chain), built the first time one of its frames is requested. Everything is a pure function of the frame.
 import * as THREE from "three";

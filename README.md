@@ -229,6 +229,7 @@ The full parameter reference is in [`style-bible.md`](cartoon-why-explainer/refe
 explainer-skil/
 ├── cartoon-why-explainer/          ← the skill (copy this folder to ~/.claude/skills/)
 │   ├── SKILL.md                    ← the workflow Claude follows
+│   ├── LICENSE · NOTICE.md         ← MIT + the files with their own licences
 │   ├── references/
 │   │   ├── analysis.md             ← what 8 popular explainer Shorts have in common
 │   │   ├── style-bible.md          ← look, cast, cards, sets, render-order rules
@@ -247,7 +248,8 @@ explainer-skil/
 │       ├── public/fonts/           ← Poppins Bold (OFL)
 │       └── lab/lessons.md          ← lessons learned, read before each stage
 ├── docs/                           ← README images and the demo video
-└── LICENSE
+├── LICENSE                         ← MIT
+└── NOTICE.md                       ← third-party licences (sounds, font, narration)
 ```
 
 ## Configuration
@@ -300,7 +302,10 @@ Fix the shot in `make_story.py` and run `build` again.
 
 ## Credits and licences
 
-- **Code:** [MIT](LICENSE).
+- **This repository:** [MIT](LICENSE), copyright (c) 2026 Mayanthaz. That covers the code, the skill, the docs, the demo episode and the images.
+  - Every code file carries an `SPDX-License-Identifier: MIT` header.
+  - The skill folder and the studio template each include their own `LICENSE` and `NOTICE.md`, so the terms travel with whichever folder you copy.
+  - [NOTICE.md](NOTICE.md) lists the few files that keep their own licences.
 - **Sound effects:** every file in `sfx/` is either CC0 (public domain, from [Freesound](https://freesound.org/); creator and page for each one are in [`sfx/credits.json`](cartoon-why-explainer/template/sfx/credits.json)) or synthesized in code.
 - **Font:** [Poppins](https://fonts.google.com/specimen/Poppins) Bold, SIL Open Font License ([`OFL-Poppins.txt`](cartoon-why-explainer/template/public/fonts/OFL-Poppins.txt)).
 - **Demo narration:** generated with [ElevenLabs](https://elevenlabs.io/), voice "Liam".

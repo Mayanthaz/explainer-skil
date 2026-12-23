@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 import React from "react";
 import { Composition } from "remotion";
 import { CanvasHost } from "./remotion/CanvasHost";

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Look presets: sky + fog + light rig + post chain. One look per shot. Values are tuned by the comparison loop.
 import * as THREE from "three";
 import { Registry } from "../core/registry";

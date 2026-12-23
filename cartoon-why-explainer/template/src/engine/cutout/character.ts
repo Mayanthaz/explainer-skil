@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // 2D cutout characters for the cartoon explainer format (2026-12-23). Original design for this studio:
 // a wide "squircle" head with big oval eyes, thick rounded brows and a small button nose, a bean-shaped torso,
 // noodle arms in two pieces with round mitten hands, short legs with rounded shoes, all outlined in one ink colour.

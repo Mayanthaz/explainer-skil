@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // A castle courtyard, open to the sky: flagstone floor, a high wall with an arched gate and battlements, two round
 // towers with cone roofs, banners, a carpet running from the gate toward the camera, and torches on the wall.
 // The subject stands near the origin; the wall is behind them at -Z. One builder, two palettes.

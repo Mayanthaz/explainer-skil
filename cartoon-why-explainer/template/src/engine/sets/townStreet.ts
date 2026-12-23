@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // SET B/C — a town street: cobbled ground, a row of houses down one or both sides (stone walls with window grids,
 // gable roofs, chimneys), a kerb, and optional fire bowls along it. One builder serves both kingdoms through its
 // palette. The street runs along -Z; x < 0 is the left side. Units are studs; ground is y = 0.

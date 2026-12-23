@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // The blocky avatar: six rigid parts, measured on the reference (reconstruction report B, section 1).
 // Units are studs. Feet at y = 0, facing +Z. "L" = the left of the character = +X.
 //   legs 1x2x1 (y 0..2), torso 2x2x1 (y 2..4), arms 1x2x1 hanging from the torso top corners,

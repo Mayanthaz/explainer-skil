@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mayanthaz
 // Easing functions and the keyframe-track evaluator. Everything is a pure function of its inputs (seekable).
 export type EaseName = string;
 
